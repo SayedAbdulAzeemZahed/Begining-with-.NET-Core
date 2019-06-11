@@ -60,3 +60,34 @@ C:\Users\Sayed Abdul Azeem\Desktop\HRMIS\Begining-with-.NET-Core\Crud with .NetC
 C:\Users\Sayed Abdul Azeem\Desktop\HRMIS\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Employee\Index.g.cshtml.cs
 C:\Users\Sayed Abdul Azeem\Desktop\HRMIS\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Employee\AddOrEdit.g.cshtml.cs
 C:\Users\Sayed Abdul Azeem\Desktop\HRMIS\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.csprojAssemblyReference.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\bin\Debug\netcoreapp2.2\Crud with .NetCore.deps.json
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\bin\Debug\netcoreapp2.2\Crud with .NetCore.runtimeconfig.json
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\bin\Debug\netcoreapp2.2\Crud with .NetCore.runtimeconfig.dev.json
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\bin\Debug\netcoreapp2.2\Crud with .NetCore.dll
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\bin\Debug\netcoreapp2.2\Crud with .NetCore.pdb
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\bin\Debug\netcoreapp2.2\Crud with .NetCore.Views.dll
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\bin\Debug\netcoreapp2.2\Crud with .NetCore.Views.pdb
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.csproj.CoreCompileInputs.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.RazorAssemblyInfo.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.RazorAssemblyInfo.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.AssemblyInfoInputs.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.AssemblyInfo.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.TagHelpers.input.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.TagHelpers.output.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.RazorCoreGenerate.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Employee\AddOrEdit.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Employee\Index.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Home\Index.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Home\Privacy.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Shared\Error.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Shared\_CookieConsentPartial.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Shared\_Layout.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\Shared\_ValidationScriptsPartial.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\_ViewImports.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Razor\Views\_ViewStart.g.cshtml.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.RazorTargetAssemblyInfo.cache
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.RazorTargetAssemblyInfo.cs
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.Views.pdb
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.dll
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.pdb
+C:\Users\Eng Azeem Zahed\Documents\GitHub\Begining-with-.NET-Core\Crud with .NetCore\obj\Debug\netcoreapp2.2\Crud with .NetCore.csproj.CopyComplete

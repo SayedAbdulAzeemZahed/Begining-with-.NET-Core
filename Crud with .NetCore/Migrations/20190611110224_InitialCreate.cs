@@ -24,8 +24,6 @@ namespace Crud_with_.NetCore.Migrations
                 });
         }
 
-
-
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(

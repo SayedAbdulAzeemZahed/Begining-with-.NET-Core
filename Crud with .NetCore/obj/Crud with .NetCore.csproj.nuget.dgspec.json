@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Sayed Abdul Azeem\\Desktop\\HRMIS\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj": {}
+    "C:\\Users\\Eng Azeem Zahed\\Documents\\GitHub\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Sayed Abdul Azeem\\Desktop\\HRMIS\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj": {
+    "C:\\Users\\Eng Azeem Zahed\\Documents\\GitHub\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sayed Abdul Azeem\\Desktop\\HRMIS\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj",
+        "projectUniqueName": "C:\\Users\\Eng Azeem Zahed\\Documents\\GitHub\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj",
         "projectName": "Crud with .NetCore",
-        "projectPath": "C:\\Users\\Sayed Abdul Azeem\\Desktop\\HRMIS\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj",
-        "packagesPath": "C:\\Users\\Sayed Abdul Azeem\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sayed Abdul Azeem\\Desktop\\HRMIS\\Begining-with-.NET-Core\\Crud with .NetCore\\obj\\",
+        "projectPath": "C:\\Users\\Eng Azeem Zahed\\Documents\\GitHub\\Begining-with-.NET-Core\\Crud with .NetCore\\Crud with .NetCore.csproj",
+        "packagesPath": "C:\\Users\\Eng Azeem Zahed\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Eng Azeem Zahed\\Documents\\GitHub\\Begining-with-.NET-Core\\Crud with .NetCore\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
         ],
         "configFilePaths": [
-          "C:\\Users\\Sayed Abdul Azeem\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Eng Azeem Zahed\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [

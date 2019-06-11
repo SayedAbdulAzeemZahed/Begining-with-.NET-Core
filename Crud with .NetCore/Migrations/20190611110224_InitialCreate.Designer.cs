@@ -9,7 +9,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Crud_with_.NetCore.Migrations
 {
     [DbContext(typeof(EmployeeContext))]
-    [Migration("20190530053325_InitialCreate")]
+    [Migration("20190611110224_InitialCreate")]
     partial class InitialCreate
     {
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
